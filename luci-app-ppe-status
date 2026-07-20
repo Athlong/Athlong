@@ -1,0 +1,5 @@
+MTK_PPE utilization info for the LuCI status page (OpenWrt webUI).
+
+OpenWrt >= 25.12.0.
+
+Lite version: [luci-app-ppe-status](https://github.com/athlong/luci-app-ppe-status).
